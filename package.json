@@ -1,0 +1,42 @@
+{
+  "name": "@khrtz/impression-eval",
+  "version": "0.1.0",
+  "description": "Paired ROC AUC and bootstrap intervals on matched recommendation impressions.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "docs/overview.png",
+    "README.en.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "demo": "node examples/demo.mjs",
+    "prepack": "npm run build"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/khrtz/impression-eval.git"
+  },
+  "homepage": "https://github.com/khrtz/impression-eval",
+  "bugs": "https://github.com/khrtz/impression-eval/issues",
+  "license": "MIT",
+  "keywords": [
+    "roc-auc",
+    "evaluation",
+    "recommender-systems",
+    "typescript"
+  ],
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}
